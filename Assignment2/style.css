@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f9;
+}
+
+.navbar {
+    text-align: center;
+    background-color: #333;
+    padding: 15px;
+}
+
+.navbar a {
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+.navbar a:hover {
+    background: #575757;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.card {
+    width: 70%;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px gray;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
